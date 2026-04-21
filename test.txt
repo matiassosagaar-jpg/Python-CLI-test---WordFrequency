@@ -1,0 +1,11 @@
+Hello world! This is a simple test.
+This test is meant to test word frequency counting.
+
+Python is great. Python is simple.
+But simple code is often the best code.
+
+Game development requires performance.
+Performance matters in a game engine.
+But tools can be slower.
+
+hello Hello HELLO world world world.
